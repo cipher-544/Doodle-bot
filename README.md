@@ -85,10 +85,6 @@ Tune these numbers at the top of `doodle_bot.ino` on chart paper first:
 | `TURN_MS` | Time for a 90° turn; under-turns → raise it |
 | `TURN_SPEED` | Speed while turning |
 
-## Credits
-
-Wiring and approach inspired by [DoodleBot_1st](https://github.com/aryan-anand-sde/DoodleBot_1st).
-
 ## Author
 
-Devansh Agarwal, B.Tech Electrical Engineering, MNNIT Allahabad
+Devansh Agarwal, Nabh Shivhare, Ronak gupta B.Tech Electrical Engineering, MNNIT Allahabad
